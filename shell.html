@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shell | Loomie</title>
+    <link rel="stylesheet" href="stylesheets/style.css" />
+  </head>
+  <body>
+    <main class="product-page product-page-shell">
+      <header class="product-header">
+        <a class="product-back" href="catalog.html" aria-label="Вернуться в каталог">
+          <svg viewBox="0 0 46 28" aria-hidden="true">
+            <path d="M16 4L4 14L16 24"></path>
+            <path d="M5 14H42"></path>
+          </svg>
+          <span>Вернуться в каталог</span>
+        </a>
+
+        <a class="product-cart" href="cart.html" aria-label="Корзина">
+          <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M8 9H26L23.8 20H10.2L8 9Z"></path>
+            <path d="M8 9L6.8 5H4"></path>
+            <circle cx="12" cy="25" r="1.8"></circle>
+            <circle cx="22" cy="25" r="1.8"></circle>
+          </svg>
+        </a>
+      </header>
+
+      <section class="product-hero" aria-label="Shell">
+        <div class="product-gallery">
+          <img class="product-main-image" src="images/ShellBag.jpg" alt="Сумка Shell" />
+
+          <div class="product-thumbs" aria-label="Фотографии Shell">
+            <button
+              class="product-thumb is-active"
+              type="button"
+              data-gallery-src="images/ShellBag.jpg"
+              data-gallery-alt="Сумка Shell"
+              data-thumb-default="images/stroked.jpg"
+              data-thumb-active="images/stroked.jpg"
+              aria-label="Показать Shell"
+            >
+              <img src="images/stroked.jpg" alt="Shell" />
+            </button>
+
+            <button
+              class="product-thumb"
+              type="button"
+              data-gallery-src="images/openbag3.jpg"
+              data-gallery-alt="Сумка Shell внутри"
+              data-thumb-default="images/OpenBag.jpg"
+              data-thumb-active="images/SecondVectored.jpg"
+              aria-label="Показать Shell внутри"
+            >
+              <img src="images/OpenBag.jpg" alt="Shell внутри" />
+            </button>
+
+            <button
+              class="product-thumb"
+              type="button"
+              data-gallery-src="images/allBag3.jpg"
+              data-gallery-alt="Размеры Shell"
+              data-thumb-default="images/allCollection.jpg"
+              data-thumb-active="images/allCollection.jpg"
+              aria-label="Показать размеры Shell"
+            >
+              <img src="images/allCollection.jpg" alt="Размеры Shell" />
+            </button>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <h1>сумка <span>Shell</span></h1>
+          <p class="product-price">3 490 ₽</p>
+
+          <button class="product-buy-button" type="button" data-product="Shell">КУПИТЬ</button>
+
+          <h2>Описание</h2>
+          <p class="product-description">
+            Выполнена из Bananatex - прочного растительного материала из волокон банановой пальмы абака. Натуральная фактура и высокая износостойкость
+          </p>
+        </div>
+      </section>
+
+      <section class="related-products" aria-label="Другие товары">
+        <h2>Другие товары</h2>
+
+        <div class="related-grid">
+          <article class="related-card">
+            <img src="images/StoneBag.jpg" alt="Stone" />
+            <h3>Stone</h3>
+          </article>
+
+          <article class="related-card">
+            <img src="images/SoftBag.jpg" alt="Soft" />
+            <h3>Soft</h3>
+          </article>
+
+          <article class="related-card">
+            <img src="images/FieldBag3.jpg" alt="Field" />
+            <h3>Field</h3>
+          </article>
+        </div>
+      </section>
+
+      <p class="cart-live-message" aria-live="polite"></p>
+    </main>
+
+    <script src="javascripts/catalog.js"></script>
+  </body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loomie</title>
+    <link rel="stylesheet" href="stylesheets/style.css" />
+    <link rel="stylesheet" href="stylesheets/animation.css?v=usecase-reveal" />
+  </head>
+  <body>
+    <main class="home-page">
+      <section class="hero" aria-label="Главный экран Loomie">
+        <header class="site-header">
+          <nav class="main-nav" aria-label="Основное меню">
+            <div class="nav-group nav-group-left">
+              <a class="nav-control nav-icon nav-menu" href="menu.html" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+              </a>
+
+              <a class="nav-control nav-icon nav-search" href="search.html" aria-label="Поиск">
+                <svg class="search-icon" viewBox="0 0 36 36" aria-hidden="true">
+                  <circle cx="20" cy="14" r="9.5"></circle>
+                  <path d="M13.2 20.8L7.2 26.8"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="nav-group nav-group-right">
+              <a class="nav-link" href="catalog.html">Каталог</a>
+              <a class="nav-link" href="about.html">О нас</a>
+              <a class="nav-link" href="materials.html">Материалы</a>
+
+              <a class="nav-control nav-icon" href="cart.html" aria-label="Корзина">
+                <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M8 9H26L23.8 20H10.2L8 9Z"></path>
+                  <path d="M8 9L6.8 5H4"></path>
+                  <circle cx="12" cy="25" r="1.8"></circle>
+                  <circle cx="22" cy="25" r="1.8"></circle>
+                </svg>
+              </a>
+            </div>
+          </nav>
+        </header>
+
+        <img class="hero-logo" src="assets/images/icon-logo.svg" alt="Loomie" />
+      </section>
+
+      <section class="home-catalog-preview" aria-label="Коллекция сумок">
+        <div class="preview-products">
+          <article class="preview-product">
+            <img src="images/StoneBag.jpg" alt="Stone" />
+            <h2>Stone</h2>
+          </article>
+
+          <article class="preview-product">
+            <img src="images/SoftBag.jpg" alt="Soft" />
+            <h2>Soft</h2>
+          </article>
+
+          <article class="preview-product">
+            <img src="images/ShellBag.jpg" alt="Shell" />
+            <h2>Shell</h2>
+          </article>
+        </div>
+
+        <a class="catalog-preview-button" href="catalog.html">ПЕРЕЙТИ В КАТАЛОГ</a>
+      </section>
+
+      <section class="home-story" aria-label="О сумках Loomie">
+        <div class="story-content">
+          <img class="story-image" src="images/Pose.jpg" alt="Сумка Loomie в городе" />
+
+          <p class="story-text reveal-up">
+            Мы создаем сумки для спонтанных планов и дней, которые меняются на ходу. Её можно взять в город, на пляж, в поездку или просто туда, где нужно чуть больше свободы. Одна мягкая форма раскрывается в три формата: mini, medium и full
+          </p>
+        </div>
+      </section>
+
+      <section class="home-eco" aria-label="Экологичные материалы">
+        <p class="eco-text reveal-up">
+          Только современные экологичные материалы, чтобы сумка была лёгкой, удобной и приятной каждый день.
+        </p>
+
+        <img class="eco-image" src="images/BagEco.png" alt="Экологичная сумка Loomie" />
+      </section>
+
+      <section class="home-materials" aria-label="Материалы Loomie">
+        <div class="materials-row">
+          <article class="material-card reveal-material">
+            <img src="images/econyl.jpg" alt="Econyl" />
+            <p><span>01</span><span>Econyl</span></p>
+          </article>
+
+          <article class="material-card reveal-material">
+            <img src="images/Cordura.jpg" alt="Cordura" />
+            <p><span>02</span><span>Cordura</span></p>
+          </article>
+
+          <article class="material-card reveal-material">
+            <img src="images/bananatex.jpg" alt="Bananatex" />
+            <p><span>03</span><span>Bananatex</span></p>
+          </article>
+
+          <article class="material-card reveal-material">
+            <img src="images/recycled polyester.jpg" alt="recycled polyester" />
+            <p><span>04</span><span>recycled polyester</span></p>
+          </article>
+
+          <article class="material-card reveal-material">
+            <img src="images/waxed organic canvas.jpg" alt="waxed organic canvas" />
+            <p><span>05</span><span>waxed organic canvas</span></p>
+          </article>
+        </div>
+
+        <div class="materials-actions">
+          <a class="materials-button" href="materials.html">МАТЕРИАЛЫ</a>
+          <span class="materials-archive">Архив</span>
+        </div>
+
+        <p class="materials-description">
+          Мы выбрали пять современных материалов, чтобы каждая Loomie отличалась не только цветом, но и ощущением. Лёгкие, прочные, тактильные и более ответственные ткани — для сумки, которую хочется брать с собой каждый день
+        </p>
+      </section>
+
+      <section class="home-usecases" aria-label="Форматы Loomie">
+        <div class="usecase-grid">
+          <article class="usecase-card">
+            <img class="usecase-bag usecase-bag-air reveal-usecase" src="images/AirBag2.png" alt="Air" />
+            <img class="usecase-model usecase-model-one reveal-usecase" src="images/Model1.png" alt="Модель с сумкой Air" />
+            <p class="usecase-text reveal-usecase-text">
+              Вместит форму, бутылку и всё, что нужно после тренировки
+            </p>
+          </article>
+
+          <span class="usecase-divider reveal-usecase" aria-hidden="true"></span>
+
+          <article class="usecase-card">
+            <img class="usecase-bag usecase-bag-soft reveal-usecase" src="images/SoftBag2.png" alt="Soft" />
+            <img class="usecase-model usecase-model-two reveal-usecase" src="images/Model2.png" alt="Модель с сумкой Soft" />
+            <p class="usecase-text reveal-usecase-text">
+              Лёгкая сумка для кофе, наушников, книги и спонтанных планов
+            </p>
+          </article>
+
+          <span class="usecase-divider reveal-usecase" aria-hidden="true"></span>
+
+          <article class="usecase-card">
+            <img class="usecase-bag usecase-bag-field reveal-usecase" src="images/FieldBag2.png" alt="Field" />
+            <img class="usecase-model usecase-model-three reveal-usecase" src="images/Model3.png" alt="Модель с сумкой Field" />
+            <p class="usecase-text reveal-usecase-text">
+              Меняет формат на ходу и подстраивается под ритм твоего дня
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="home-footer" aria-label="Подвал сайта">
+        <img class="footer-image" src="images/podval.png" alt="Loomie" />
+      </footer>
+    </main>
+    <script src="javascripts/home.js?v=usecase-reveal"></script>
+    <script src="javascripts/catalog.js"></script>
+  </body>
+</html>

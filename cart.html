@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корзина | Loomie</title>
+    <link rel="stylesheet" href="stylesheets/style.css" />
+  </head>
+  <body>
+    <main class="cart-page">
+      <header class="cart-header">
+        <a class="cart-back" href="catalog.html" aria-label="Вернуться в каталог">
+          <svg viewBox="0 0 46 28" aria-hidden="true">
+            <path d="M16 4L4 14L16 24"></path>
+            <path d="M5 14H42"></path>
+          </svg>
+          <span>Вернуться в каталог</span>
+        </a>
+
+        <a class="cart-header-link" href="index.html">На главную</a>
+      </header>
+
+      <section class="cart-layout" data-cart-root>
+        <section class="cart-order" aria-label="Товары в корзине">
+          <h1>Корзина</h1>
+
+          <div class="cart-items" data-cart-items></div>
+
+          <div class="cart-empty" data-cart-empty hidden>
+            <p>Корзина пока пустая</p>
+            <a href="catalog.html">Перейти в каталог</a>
+          </div>
+        </section>
+
+        <section class="cart-checkout" aria-label="Оформление заказа">
+          <h2>Оформление</h2>
+
+          <div class="cart-summary">
+            <span>Итого</span>
+            <strong data-cart-total>0 ₽</strong>
+          </div>
+
+          <form class="checkout-form" data-checkout-form>
+            <label>
+              <span>Имя</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+
+            <label>
+              <span>Телефон</span>
+              <input type="tel" name="phone" autocomplete="tel" required />
+            </label>
+
+            <label>
+              <span>Адрес доставки</span>
+              <input type="text" name="address" autocomplete="street-address" required />
+            </label>
+
+            <label>
+              <span>Номер карты</span>
+              <input
+                type="text"
+                name="card"
+                inputmode="numeric"
+                autocomplete="cc-number"
+                maxlength="19"
+                placeholder="0000 0000 0000 0000"
+                required
+              />
+            </label>
+
+            <div class="checkout-fields-row">
+              <label>
+                <span>Срок</span>
+                <input type="text" name="date" inputmode="numeric" autocomplete="cc-exp" maxlength="5" placeholder="MM/YY" required />
+              </label>
+
+              <label>
+                <span>CVC</span>
+                <input type="password" name="cvc" inputmode="numeric" autocomplete="cc-csc" maxlength="3" required />
+              </label>
+            </div>
+
+            <button class="checkout-submit" type="submit">ОПЛАТИТЬ</button>
+            <p class="checkout-message" data-checkout-message aria-live="polite"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="javascripts/catalog.js"></script>
+  </body>
+</html>
